@@ -1,6 +1,6 @@
 cask "melisma" do
-  version "1.0.0"
-  sha256 "d13a1786257c6efb24a6d1b1e803b541c9aa23fe29d9594c484e7c6d4b3dddd2"
+  version "1.2.0"
+  sha256 "3b55d91f1049e04a1801eee92e8b985ccf60217fed27e83dfeecb6cfb90eed4d"
 
   url "https://github.com/melisma-app/Melisma/releases/download/v#{version}/Melisma-#{version}-arm64.dmg"
   name "Melisma"
